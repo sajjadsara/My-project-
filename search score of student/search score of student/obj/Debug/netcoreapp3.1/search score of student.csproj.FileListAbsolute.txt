@@ -1,0 +1,14 @@
+E:\code\Git Hub\search score of student\search score of student\bin\Debug\netcoreapp3.1\search score of student.exe
+E:\code\Git Hub\search score of student\search score of student\bin\Debug\netcoreapp3.1\search score of student.deps.json
+E:\code\Git Hub\search score of student\search score of student\bin\Debug\netcoreapp3.1\search score of student.runtimeconfig.json
+E:\code\Git Hub\search score of student\search score of student\bin\Debug\netcoreapp3.1\search score of student.runtimeconfig.dev.json
+E:\code\Git Hub\search score of student\search score of student\bin\Debug\netcoreapp3.1\search score of student.dll
+E:\code\Git Hub\search score of student\search score of student\bin\Debug\netcoreapp3.1\search score of student.pdb
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.csproj.AssemblyReference.cache
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.AssemblyInfoInputs.cache
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.AssemblyInfo.cs
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.csproj.CoreCompileInputs.cache
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.dll
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.pdb
+E:\code\Git Hub\search score of student\search score of student\obj\Debug\netcoreapp3.1\search score of student.genruntimeconfig.cache
